@@ -1,4 +1,4 @@
-**Overview:**
+![](https://pendaflex247.github.io/assets/img/aws-s3-static-website/20230708195920.png)**Overview:**
 1. AWS Route53: Buy/setup a domain name.
 2. AWS Certificate Manager: Assign SSL Certificate for the domain.
 3. AWS S3 Bucket: Create S3 bucket with static website.
