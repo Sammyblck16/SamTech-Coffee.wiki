@@ -8,6 +8,7 @@
 -Get a domain Name -Search for route 53 -under domain > register domain
 ![image](https://github.com/Sammyblck16/SamTech-Coffee/assets/93413975/17c71dbc-13f8-4dd6-822c-1480efca61bc)
 ![](C:\Users\PC\Desktop\iberisam.click\Capture1.JPG)
+![](https://us-east-1.console.aws.amazon.com/route53/domains/home?region=us-east-1#/)
 
 
 
