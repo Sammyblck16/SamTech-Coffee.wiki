@@ -1,4 +1,4 @@
-![](https://pendaflex247.github.io/assets/img/aws-s3-static-website/20230708195920.png)**Overview:**
+**Overview:**
 1. AWS Route53: Buy/setup a domain name.
 2. AWS Certificate Manager: Assign SSL Certificate for the domain.
 3. AWS S3 Bucket: Create S3 bucket with static website.
@@ -6,9 +6,8 @@
 
 **Steps 1: Route 53**
 -Get a domain Name -Search for route 53 -under domain > register domain
-
 ![image](https://github.com/Sammyblck16/SamTech-Coffee/assets/93413975/17c71dbc-13f8-4dd6-822c-1480efca61bc)
-C:\Users\PC\Desktop\iberisam.click\Capture1.JPG
+![](C:\Users\PC\Desktop\iberisam.click\Capture1.JPG)
 
 
 
