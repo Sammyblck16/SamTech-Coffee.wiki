@@ -1,12 +1,13 @@
-Overview:
-AWS Route53: Buy/setup a domain name.
-AWS Certificate Manager: Assign SSL Certificate for the domain.
-AWS S3 Bucket: Create S3 bucket with static website.
-AWS CloudFront: Map CloudFront endpoint (S3-CF-Route53).
+**Overview:**
+1. AWS Route53: Buy/setup a domain name.
+2. AWS Certificate Manager: Assign SSL Certificate for the domain.
+3. AWS S3 Bucket: Create S3 bucket with static website.
+4. AWS CloudFront: Map CloudFront endpoint (S3-CF-Route53).
 
-Steps 1: Route 53
+**Steps 1: Route 53**
 -Get a domain Name -Search for route 53 -under domain > register domain
 
+![image](https://github.com/Sammyblck16/SamTech-Coffee/assets/93413975/17c71dbc-13f8-4dd6-822c-1480efca61bc)
 
 
 
